@@ -36,11 +36,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
         if (isValid) {
             feedbackDiv.textContent = "Registration successful!";
-            feedbackDiv.style.color = "#28a745"; // Green
+            feedbackDiv.style.color = "#28a745"; // Green for success
             feedbackDiv.style.backgroundColor = "#d4edda";
         } else {
             feedbackDiv.innerHTML = messages.join("<br>");
-            feedbackDiv.style.color = "#d8000c"; // Red
+            feedbackDiv.style.color = "#dc3545"; // 🔴 Required error color
             feedbackDiv.style.backgroundColor = "#ffbaba";
         }
     });
